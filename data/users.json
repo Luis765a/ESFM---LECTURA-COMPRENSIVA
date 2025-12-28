@@ -1,6 +1,25 @@
 {
   "users": [
     { "username": "Luis", "password": "1234" },
-    { "username": "cliente02", "password": "X9y8Z7w6" }
+    { "username": "Carlos", "password": "1234" }
+    { "username": "Diana", "password": "1234" }
+    { "username": "Juan", "password": "1234" }
+    { "username": "Rocio", "password": "1234" }
+    { "username": "Milenca", "password": "1234" }
+    { "username": "Bladimir", "password": "1234" }
+    { "username": "Abigail", "password": "1234" }
+    { "username": "Alex", "password": "1234" }
+    { "username": "Marco", "password": "1234" }
+    { "username": "Juancho", "password": "1234" }
+    { "username": "Freddy", "password": "1234" }
+    { "username": "Vargas", "password": "1234" }
+    { "username": "Iris", "password": "1234" }
+    { "username": "Estefania", "password": "1234" }
+    { "username": "Brahyan", "password": "1234" }
+    { "username": "Mauricio", "password": "1234" }
+    { "username": "Guillermo", "password": "1234" }
+    { "username": "Admin", "password": "1234" }
+    
   ]
 }
+
